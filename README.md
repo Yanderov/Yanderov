@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=4000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=380&height=40&lines=Reverse+Engineer+%7C+Security+Research" alt="profile" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=4000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=420&height=40&lines=Reverse+Engineer+%7C+Security+Research" alt="profile" />
 
 </div>
 
-<table>
+<br>
+
+<table border="0" cellpadding="0" cellspacing="0" style="border: none;">
 <tr>
-<td valign="middle" width="58%">
+<td valign="middle" width="58%" style="border: none; padding-right: 20px;">
 
 ### Yanderov
 
@@ -34,13 +36,15 @@ Private tool development and security research.
 <img src="https://img.shields.io/badge/STALCRAFT-111111?style=flat-square" />
 
 </td>
-<td valign="middle" width="42%" align="center">
+<td valign="middle" width="42%" align="center" style="border: none;">
 
 <img src="https://media.giphy.com/media/8FD8xV05WRZn6EQ4L4/giphy.gif" width="250" alt="" />
 
 </td>
 </tr>
 </table>
+
+<br>
 
 <div align="center">
 <a href="https://discord.com/users/1480885322731618381"><img src="https://lanyard-profile-readme.vercel.app/api/1480885322731618381?theme=dark&bg=000000&hideDiscrim=true" alt="discord" width="400" /></a>
