@@ -1,44 +1,38 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=4000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=420&height=40&lines=Reverse+Engineer+%7C+Security+Research" alt="profile" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=4000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&height=45&lines=Reverse+Engineer+%7C+Security+Research" alt="Profile" />
 
 </div>
 
 <br>
 
-<table border="0" cellpadding="0" cellspacing="0" style="border: none;">
+<table border="0" frame="void" rules="none" width="100%" cellpadding="0" cellspacing="0">
 <tr>
-<td valign="middle" width="58%" style="border: none; padding-right: 20px;">
+<td width="58%" valign="middle" style="border: none;">
 
-### Yanderov
+## Yanderov
 
-Reverse engineer focused on game systems and internal analysis.<br>
-Private tool development and security research.
+Reverse engineer focused on game systems, software internals and low-level analysis.
+
+Private tool development, debugging and security research.
 
 <br>
 
-<b>tech</b><br>
-<img src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/x64dbg-111111?style=flat-square" />
-<img src="https://img.shields.io/badge/IDA-111111?style=flat-square" />
-<img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-111111?style=flat-square&logo=visualstudiocode&logoColor=white" />
+**TECH STACK**
 
-<br><br>
+<img src="https://img.shields.io/badge/C%2B%2B-161616?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/Python-161616?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/x64dbg-161616?style=flat-square" /> <img src="https://img.shields.io/badge/IDA-161616?style=flat-square" /> <img src="https://img.shields.io/badge/Git-161616?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/VS_Code-161616?style=flat-square&logo=visualstudiocode&logoColor=white" />
 
-<b>games</b><br>
-<img src="https://img.shields.io/badge/Dota_2-111111?style=flat-square&logo=steam&logoColor=white" />
-<img src="https://img.shields.io/badge/CS2-111111?style=flat-square&logo=counterstrike&logoColor=white" />
-<img src="https://img.shields.io/badge/osu!-111111?style=flat-square&logo=osu&logoColor=white" />
-<img src="https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=white" />
-<img src="https://img.shields.io/badge/Stray-111111?style=flat-square" />
-<img src="https://img.shields.io/badge/STALCRAFT-111111?style=flat-square" />
+<br>
+
+**GAMES**
+
+<img src="https://img.shields.io/badge/Dota_2-161616?style=flat-square&logo=steam&logoColor=white" /> <img src="https://img.shields.io/badge/CS2-161616?style=flat-square&logo=counterstrike&logoColor=white" /> <img src="https://img.shields.io/badge/osu!-161616?style=flat-square&logo=osu&logoColor=white" /> <img src="https://img.shields.io/badge/Rust-161616?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Stray-161616?style=flat-square" /> <img src="https://img.shields.io/badge/STALCRAFT-161616?style=flat-square" />
 
 </td>
-<td valign="middle" width="42%" align="center" style="border: none;">
 
-<img src="https://media.giphy.com/media/8FD8xV05WRZn6EQ4L4/giphy.gif" width="250" alt="" />
+<td width="42%" align="center" valign="middle" style="border: none;">
+
+<img src="https://media.giphy.com/media/8FD8xV05WRZn6EQ4L4/giphy.gif" width="280" alt="Animation" />
 
 </td>
 </tr>
@@ -47,5 +41,9 @@ Private tool development and security research.
 <br>
 
 <div align="center">
-<a href="https://discord.com/users/1480885322731618381"><img src="https://lanyard-profile-readme.vercel.app/api/1480885322731618381?theme=dark&bg=000000&hideDiscrim=true" alt="discord" width="400" /></a>
+
+<a href="https://discord.com/users/1480885322731618381">
+<img src="https://lanyard-profile-readme.vercel.app/api/1480885322731618381?theme=dark&bg=000000&hideDiscrim=true" width="400" alt="Discord Status" />
+</a>
+
 </div>
