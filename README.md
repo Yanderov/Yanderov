@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=4000&pause=1200&color=FF2B2B&center=true&vCenter=true&width=460&height=44&lines=Luau+%2F+Roblox+developer" alt="Yanderov" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=4000&pause=1200&color=FF2B2B&center=true&vCenter=true&width=460&height=44&lines=Reverse+Engineer+%7C+Security+Research" alt="profile" />
 
 </div>
 
@@ -10,22 +10,22 @@
 
 ### Yanderov
 
-Luau / Roblox scripter.<br>
-Reverse engineering &amp; exploit scripting.<br>
+Reverse engineer focused on game systems and internal analysis.<br>
+Private tool development and security research.
 
 <br>
 
 <b>tech</b><br>
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" />
-<img src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=robloxstudio&logoColor=white" />
-<img src="https://img.shields.io/badge/Roblox_Studio-111111?style=flat-square&logo=robloxstudio&logoColor=white" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/x64dbg-111111?style=flat-square" />
+<img src="https://img.shields.io/badge/IDA-111111?style=flat-square" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
 
 <br><br>
 
 <b>games</b><br>
-<img src="https://img.shields.io/badge/Roblox-111111?style=flat-square&logo=roblox&logoColor=white" />
 <img src="https://img.shields.io/badge/Dota_2-9B111E?style=flat-square&logo=steam&logoColor=white" />
 <img src="https://img.shields.io/badge/CS2-2B2B2B?style=flat-square&logo=counterstrike&logoColor=white" />
 <img src="https://img.shields.io/badge/osu!-2B2B2B?style=flat-square&logo=osu&logoColor=white" />
