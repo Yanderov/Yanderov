@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=4000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=460&height=44&lines=Reverse+Engineer+%7C+Security+Research" alt="profile" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=4000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=380&height=40&lines=Reverse+Engineer+%7C+Security+Research" alt="profile" />
 
 </div>
 
@@ -42,10 +42,6 @@ Private tool development and security research.
 </tr>
 </table>
 
-<table align="center">
-<tr><td align="center">
-
-<a href="https://discord.com/users/1480885322731618381"><img src="https://lanyard-profile-readme.vercel.app/api/1480885322731618381?theme=dark&bg=000000&borderRadius=10px&hideDiscrim=true" alt="discord" width="400" /></a>
-
-</td></tr>
-</table>
+<div align="center">
+<a href="https://discord.com/users/1480885322731618381"><img src="https://lanyard-profile-readme.vercel.app/api/1480885322731618381?theme=dark&bg=000000&hideDiscrim=true" alt="discord" width="400" /></a>
+</div>
